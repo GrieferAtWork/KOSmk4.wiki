@@ -14,52 +14,43 @@ Also note that these snapshots contain `__ice__` folders which are normally excl
 
 | Date             | File                                                                                            | Comment       |
 | ---------------- | ----------------------------------------------------------------------------------------------- | ------------- |
-| 01.01.2019T17:18+02:00 | [kos.201901011718.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901011718.7z) | Already a bit into development. I just didn't take snapshots before |
-| 08.01.2019T12:22+02:00 | [kos.201901081222.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901081222.7z) |  |
-| 09.01.2019T00:05+02:00 | [kos.201901090005.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901090005.7z) | Abandon the first attempt to re-write `magic.dee` |
-| 13.01.2019T21:02+02:00 | [kos.201901132102.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901132102.7z) |  |
-| 14.01.2019T16:34+02:00 | [kos.201901141634.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901141634.7z) |  |
-| 15.01.2019T20:02+02:00 | [kos.201901152002.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901152002.7z) |  |
-| 15.01.2019T20:44+02:00 | [kos.201901152044.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901152044.7z) |  |
-| 20.01.2019T20:50+02:00 | [kos.201901202050.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901202050.7z) |  |
-| 22.01.2019T10:27+02:00 | [kos.201901221027.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901221027.7z) |  |
-| 23.01.2019T15:39+02:00 | [kos.201901231539.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901231539.7z) | First appearance of `/bin/init` |
-| 25.01.2019T16:03+02:00 | [kos.201901251603.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901251603.7z) |  |
-| 17.02.2019T14:32+02:00 | [kos.201902171432.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201902171432.7z) |  |
-| 18.02.2019T12:45+02:00 | [kos.201902181245.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201902181245.7z) |  |
-| 03.03.2019T12:07+02:00 | [kos.201903031207.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903031207.7z) | Start splitting things into libraries (`libdlmalloc`, `libssp`) Also: Implement the ELF dynamic linker |
-| 15.03.2019T21:12+02:00 | [kos.201903152112.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903152112.7z) | Even more libraries (`libdebuginfo`, `libdisasm`, `libinstrlen`, `libunwind`) |
-| 21.03.2019T12:36+02:00 | [kos.201903211236.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903211236.7z) | More libraries (`libvm86`) |
-| 14.04.2019T09:46+02:00 | [kos.201904140946.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904140946.7z) | The later abandoned `libstdc++` appears alongside `libdemangle`, `src/kernel/dyn-linker` becomes `libdl`, and the kernel has gotten modular driver support |
-| 14.04.2019T21:03+02:00 | [kos.201904142103.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142103.7z) |  |
-| 14.04.2019T23:00+02:00 | [kos.201904142300.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142300.7z) |  |
-| 14.04.2019T23:06+02:00 | [kos.201904142306.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142306.7z) |  |
-| 20.04.2019T13:23+02:00 | [kos.201904201323.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904201323.7z) |  |
-| 22.04.2019T13:07+02:00 | [kos.201904221307.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904221307.7z) |  |
-| 12.05.2019T10:51+02:00 | [kos.201905121051.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905121051.7z) | Introduction of a new `magic.dee` |
-| 26.05.2019T10:36+02:00 | [kos.201905261036.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905261036.7z) | Removal of the old `magic.dee` (the old one was derived from KOSmk3's magic) |
-| 27.05.2019T20:04+02:00 | [kos.201905272004.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905272004.7z) |  |
-| 16.06.2019T10:35+02:00 | [kos.201906161035.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906161035.7z) | Huge layout change: Move towards the use of VS's Open Folder feature and get rid of old vs project files. Also: Introduction of `.clang-format` (though many files havn't been updated, yet). Also: First appearance of `libvideo` |
-| 24.06.2019T13:44+02:00 | [kos.201906241344.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906241344.7z) | Addition of the `LICENSE` file, as well as some later abandoned testing of `.astylerc` |
-| 25.06.2019T20:11+02:00 | [kos.201906252011.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906252011.7z) | Abandon `.astylerc` |
-| 02.07.2019T12:43+02:00 | [kos.201907021243.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907021243.7z) |  |
-| 20.07.2019T19:23+02:00 | [kos.201907201923.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907201923.7z) | Start making use of `cpp.hint` to fix VS browsing |
-| 28.07.2019T14:36+02:00 | [kos.201907281436.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907281436.7z) | Move scripts and patches from `/binutils` into `/kos/misc` (leaving the root-directory layout finalized) |
-| 04.08.2019T22:27+02:00 | [kos.201908042227.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908042227.7z) | Big cleanup of files in `/kos/misc` |
-| 11.08.2019T19:24+02:00 | [kos.201908111924.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908111924.7z) |  |
-| 12.08.2019T22:12+02:00 | [kos.201908122212.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908122212.7z) |  |
-| 16.08.2019T20:23+02:00 | [kos.201908162023.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908162023.7z) |  |
-| 20.08.2019T19:12+02:00 | [kos.201908201912.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908201912.7z) |  |
-| 26.08.2019T17:34+02:00 | [kos.201908261734.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908261734.7z) | First appearance of `/kos/misc/make_utility.sh` (this is where busybox came in) |
-| 01.09.2019T11:53+02:00 | [kos.201909011153.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201909011153.7z) | Snapshot just before I created the git (this one includes `__ice__`, though) |
+| 2019-01-01T17:18+02:00 | [kos.201901011718.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901011718.7z) | Already a bit into development. I just didn't take snapshots before |
+| 2019-01-08T12:22+02:00 | [kos.201901081222.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901081222.7z) |  |
+| 2019-01-09T00:05+02:00 | [kos.201901090005.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901090005.7z) | Abandon the first attempt to re-write `magic.dee` |
+| 2019-01-13T21:02+02:00 | [kos.201901132102.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901132102.7z) |  |
+| 2019-01-14T16:34+02:00 | [kos.201901141634.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901141634.7z) |  |
+| 2019-01-15T20:02+02:00 | [kos.201901152002.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901152002.7z) |  |
+| 2019-01-15T20:44+02:00 | [kos.201901152044.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901152044.7z) |  |
+| 2019-01-20T20:50+02:00 | [kos.201901202050.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901202050.7z) |  |
+| 2019-01-22T10:27+02:00 | [kos.201901221027.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901221027.7z) |  |
+| 2019-01-23T15:39+02:00 | [kos.201901231539.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901231539.7z) | First appearance of `/bin/init` |
+| 2019-01-25T16:03+02:00 | [kos.201901251603.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201901251603.7z) |  |
+| 2019-02-17T14:32+02:00 | [kos.201902171432.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201902171432.7z) |  |
+| 2019-02-18T12:45+02:00 | [kos.201902181245.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201902181245.7z) |  |
+| 2019-03-03T12:07+02:00 | [kos.201903031207.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903031207.7z) | Start splitting things into libraries (`libdlmalloc`, `libssp`) Also: Implement the ELF dynamic linker |
+| 2019-03-15T21:12+02:00 | [kos.201903152112.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903152112.7z) | Even more libraries (`libdebuginfo`, `libdisasm`, `libinstrlen`, `libunwind`) |
+| 2019-03-21T12:36+02:00 | [kos.201903211236.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201903211236.7z) | More libraries (`libvm86`) |
+| 2019-04-14T09:46+02:00 | [kos.201904140946.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904140946.7z) | The later abandoned `libstdc++` appears alongside `libdemangle`, `src/kernel/dyn-linker` becomes `libdl`, and the kernel has gotten modular driver support |
+| 2019-04-14T21:03+02:00 | [kos.201904142103.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142103.7z) |  |
+| 2019-04-14T23:00+02:00 | [kos.201904142300.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142300.7z) |  |
+| 2019-04-14T23:06+02:00 | [kos.201904142306.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904142306.7z) |  |
+| 2019-04-20T13:23+02:00 | [kos.201904201323.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904201323.7z) |  |
+| 2019-04-22T13:07+02:00 | [kos.201904221307.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201904221307.7z) |  |
+| 2019-05-12T10:51+02:00 | [kos.201905121051.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905121051.7z) | Introduction of a new `magic.dee` |
+| 2019-05-26T10:36+02:00 | [kos.201905261036.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905261036.7z) | Removal of the old `magic.dee` (the old one was derived from KOSmk3's magic) |
+| 2019-05-27T20:04+02:00 | [kos.201905272004.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201905272004.7z) |  |
+| 2019-06-16T10:35+02:00 | [kos.201906161035.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906161035.7z) | Huge layout change: Move towards the use of VS's Open Folder feature and get rid of old vs project files. Also: Introduction of `.clang-format` (though many files havn't been updated, yet). Also: First appearance of `libvideo` |
+| 2019-06-24T13:44+02:00 | [kos.201906241344.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906241344.7z) | Addition of the `LICENSE` file, as well as some later abandoned testing of `.astylerc` |
+| 2019-06-25T20:11+02:00 | [kos.201906252011.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201906252011.7z) | Abandon `.astylerc` |
+| 2019-07-02T12:43+02:00 | [kos.201907021243.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907021243.7z) |  |
+| 2019-07-20T19:23+02:00 | [kos.201907201923.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907201923.7z) | Start making use of `cpp.hint` to fix VS browsing |
+| 2019-07-28T14:36+02:00 | [kos.201907281436.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201907281436.7z) | Move scripts and patches from `/binutils` into `/kos/misc` (leaving the root-directory layout finalized) |
+| 2019-08-04T22:27+02:00 | [kos.201908042227.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908042227.7z) | Big cleanup of files in `/kos/misc` |
+| 2019-08-11T19:24+02:00 | [kos.201908111924.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908111924.7z) |  |
+| 2019-08-12T22:12+02:00 | [kos.201908122212.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908122212.7z) |  |
+| 2019-08-16T20:23+02:00 | [kos.201908162023.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908162023.7z) |  |
+| 2019-08-20T19:12+02:00 | [kos.201908201912.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908201912.7z) |  |
+| 2019-08-26T17:34+02:00 | [kos.201908261734.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201908261734.7z) | First appearance of `/kos/misc/make_utility.sh` (this is where busybox came in) |
+| 2019-09-01T11:53+02:00 | [kos.201909011153.7z](https://github.com/GrieferAtWork/KOSmk4/wiki/archive/kos.201909011153.7z) | Snapshot just before I created the git (this one includes `__ice__`, though) |
 
 NOTE: Sorry that the comments don't have too much to do with the actual kernel. I wrote them after the fact by glancing at the most obvious changes I've noticed
-
-
-
-
-
-
-
-
-
